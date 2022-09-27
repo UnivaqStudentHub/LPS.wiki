@@ -4,4 +4,4 @@
 
 [Documentazione C](https://github.com/UnivaqStudentHub/LPS/wiki/Documentazione-C)
 
-[Behavior di C](https://github.com/Giacomix02/Codice-Univaq-Informatica/wiki/Behavior-di-C)
+[Behavior di C](https://github.com/UnivaqStudentHub/LPS/wiki/Behavior-di-C)
