@@ -2,6 +2,6 @@
 
 [Documentazione M68k](https://github.com/UnivaqStudentHub/LPS/wiki/Documentazione-M68k)
 
-[Documentazione C](https://github.com/Giacomix02/Codice-Univaq-Informatica/wiki/Documentazione-C)
+[Documentazione C](https://github.com/UnivaqStudentHub/LPS/wiki/Documentazione-C)
 
 [Behavior di C](https://github.com/Giacomix02/Codice-Univaq-Informatica/wiki/Behavior-di-C)
