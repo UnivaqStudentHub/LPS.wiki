@@ -1,6 +1,6 @@
 [Documentazione MIPS](https://github.com/UnivaqStudentHub/LPS/wiki/Documentazione-MIPS)
 
-[Documentazione M68k](https://github.com/Giacomix02/Codice-Univaq-Informatica/wiki/Documentazione-M68k)
+[Documentazione M68k](https://github.com/UnivaqStudentHub/LPS/wiki/Documentazione-M68k)
 
 [Documentazione C](https://github.com/Giacomix02/Codice-Univaq-Informatica/wiki/Documentazione-C)
 
